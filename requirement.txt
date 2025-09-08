@@ -1,0 +1,7 @@
+
+python-dotenv
+autogen-agentchat
+autogen-core
+autogen-ext[openai,azure,web-surfer]
+asyncio
+streamlit
